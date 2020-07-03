@@ -4,15 +4,14 @@ First of all, welcome to my space of art, where coding is elegant and fun.
 
 The tasks in the first three weeks are as follows. 
 
-## T1.1: Install necessary software apps and libraries for the environment.
+## T1: Install necessary software apps and libraries for the environment.
 1. VirtualBox
 2. Ubunto 20.04
 3. ROS (Robot Operating System)
 4. Python
 5. OpenCV Library 
-
+6. tutlebot3
 (I will update the above list the following weeks when needed)
-
 
 ***
 
@@ -22,9 +21,18 @@ The tasks in the first three weeks are as follows.
 
 ## T2.3: Python code that identifies shapes and objects using OpenCV. 
 
+***
+## T3: Create 2 nodes share a string message in a custom package. 
+*  Create a ROS workspace.
+*  Create a new package.
+*  Create publisher & subscriber nodes in python.
+***
+## T4: Install tutlebot3
+* Install tutlebot3 package
+* Install tutlebot3_simulation package
+* Launch any simulation file
 
 ***
-
 
 # Resources
 ### Installation
